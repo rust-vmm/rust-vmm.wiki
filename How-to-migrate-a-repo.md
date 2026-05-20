@@ -13,6 +13,7 @@ popd
 ```
 
 # Do the merge
+
 ```console
 git clone https://github.com/rust-vmm/rust-vmm
 pushd rust-vmm
@@ -26,6 +27,14 @@ git merge --allow-unrelated-histories <original-repo>/main
 # Reorganize the layout
 popd
 ```
+
+While reorganize the repo layout, make sure you have checked the following:
+
+- [ ] Add <original-repo> as a member of rust-vmm monorepo workspace in `Cargo.toml`
+- [ ] In `<original-repo>/Cargo.toml`, change the `repository` field to `repository.workspace = true`
+- [ ] Move and modify (when necessary) auto-publishing github action (like `.github/workflows/release-*.yml`)
+- [ ] Merge `<original-repo>/CODEOWNERS` into `CODEOWNDERS`, list them after <original-repo> entry
+- [ ] Merge `<original-repo>/.gitignore` into `.gitignore`
 
 # Create a PR
 

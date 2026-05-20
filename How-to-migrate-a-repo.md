@@ -4,6 +4,7 @@
 git clone <original-repo>
 pushd <original-repo>
 # Create a folder named <original-repo> and put everything tracked into it
+# This is to avoid conflicts while merging into rust-vmm monorepo
 mkdir <original-repo>
 mv <everything-tracked-in-repo> <original-repo>
 # Commit this change locally
@@ -30,7 +31,7 @@ popd
 
 While reorganize the repo layout, make sure you have checked the following:
 
-- [ ] Add <original-repo> as a member of rust-vmm monorepo workspace in `Cargo.toml`
+- [ ] Add <original-repo> (or members of <original-repo> if it is already a workspace) as a member of rust-vmm monorepo workspace in `Cargo.toml`
 - [ ] In `<original-repo>/Cargo.toml`, change the `repository` field to `repository.workspace = true`
 - [ ] Move and modify (when necessary) auto-publishing github action (like `.github/workflows/release-*.yml`)
 - [ ] Merge `<original-repo>/CODEOWNERS` into `CODEOWNDERS`, list them after <original-repo> entry

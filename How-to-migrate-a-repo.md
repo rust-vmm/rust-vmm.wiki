@@ -23,7 +23,7 @@ git checkout -b merge-<original-repo>-into-rust-vmm
 # Add prepared repo as local remote to fetch
 git remote add <original-repo> ../<original-repo>
 git fetch <original-repo>
-# Now merge
+# Now merge preserving the original SHA1 commits
 git merge --allow-unrelated-histories <original-repo>/main
 # Reorganize the layout
 popd

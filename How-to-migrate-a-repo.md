@@ -25,7 +25,7 @@ git remote add <original-repo> ../<original-repo>
 git fetch <original-repo>
 # Now merge preserving the original SHA1 commits
 git merge --allow-unrelated-histories <original-repo>/main
-# Reorganize the layout
+# Reorganize the layout (see the steps below)
 popd
 ```
 

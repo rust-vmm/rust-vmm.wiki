@@ -39,12 +39,26 @@ While reorganize the repo layout, make sure you have checked the following:
 
 # Create a PR
 
-TODO
+```console
+# Push the new branch in your rust-vmm fork
+git push merge-<original-repo>-into-rust-vmm <your-remote-fork>
+```
+
+- [ ] Create a PR on https://github.com/rust-vmm/rust-vmm/compare
 
 # Merge the PR
 
-TODO
+After the PR is approved, maintainers must merge it with **`Create a merge commit`** button to preserve the history.
 
 # After merging
 
-TODO
+- [ ] Move all issues still open from <original-repo> to the [rust-vmm](https://github.com/rust-vmm/rust-vmm) repo
+  - [ ] Open each single issue
+  - [ ] Click on **`-> Transfer issue`** button
+  - [ ] Select `rust-vmm` repo
+- [ ] Ask to move open PRs
+  - [ ] Close the PR (there is no way to move them)
+  - [ ] Leave a message for the author asking to re-open it in the new [rust-vmm](https://github.com/rust-vmm/rust-vmm) repo (e.g. _@ `<pr-author>` are you still interested in getting this PR merged? If yes, could you please re-open it in https://github.com/rust-vmm/rust-vmm/. We moved `<original-repo>` there._)
+- [ ] Move security advisors (it seems there is no way to move them, so we need to close and re-create)
+  - [ ] Add a reference to the original one
+  - [ ] Copy all the discussions to the new one

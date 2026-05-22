@@ -62,3 +62,6 @@ After the PR is approved, maintainers must merge it with **`Create a merge commi
 - [ ] Move security advisors (it seems there is no way to move them, so we need to close and re-create)
   - [ ] Add a reference to the original one
   - [ ] Copy all the discussions to the new one
+- [ ] Archive the repository [NOTE: only maintainers have permissions to do these actions)
+   - [ ] Update the About section of the repository to specify that it's now an archive and the code was moved: "This is a public archive. The code now lives in the mono-repo: https://github.com/rust-vmm/rust-vmm/"
+   - [ ] Archive the repository

@@ -49,6 +49,7 @@ git push merge-<original-repo>-into-rust-vmm <your-remote-fork>
 # Merge the PR
 
 After the PR is approved, maintainers must merge it with **`Create a merge commit`** button to preserve the history.
+Note: merge commits are currently disabled, so before merging the migration PR, the maintainer should enable it via "_Settings -> General -> Pull Requests -> Allow merge commits"_ and disable it after merging.
 
 # After merging
 

@@ -67,3 +67,34 @@ Note: merge commits are currently disabled, so before merging the migration PR, 
 - [ ] Archive the repository [NOTE: only maintainers have permissions to do these actions)
    - [ ] Update the About section of the repository to specify that it's now an archive and the code was moved: "This is a public archive. The code now lives in the mono-repo: https://github.com/rust-vmm/rust-vmm/"
    - [ ] Archive the repository
+
+# CODEOWNERS
+
+Repo migration is an excellent opportunity to implement the [code owners policy](https://github.com/rust-vmm/community/blob/main/MAINTAINERS.md#inactive-codeowners-policy) that we defined but never implemented. So before granting write access to all new code owners, we can do the following steps:
+
+- [ ] Open an issue in the [rust-vmm](https://github.com/rust-vmm/rust-vmm) repo using the following template (replace `TODO_*`) like we did in https://github.com/rust-vmm/rust-vmm/issues/22
+```
+After moving `TODO_ADD_CRATE_NAMES` crate to the mono-repo, we’re trying to get a better understanding of the CODEOWNERS situation. We’ve established a policy, but we’ve never enforced it, so before granting access to this new repository, we’d like to explicitly ask all code owners if they’re still interested in maintaining this crate.
+
+Currently, listed are: TODO_ADD_CODEOWNERS_USERNAMES
+
+According to our [Inactive CODEOWNERS Policy](https://github.com/rust-vmm/community/blob/main/MAINTAINERS.md#inactive-codeowners-policy):
+
+1. We will wait **1 month** from the date of this issue before proceeding with
+   any removals
+2. If you are still interested in maintaining your repository, please comment on
+   this issue
+3. If you are no longer able to maintain the repository, no action is needed -
+   we will proceed with the removal after the notification period
+4. You can be re-added as a CODEOWNER at any time in the future by pinging
+   current maintainers or opening a PR
+
+Being removed from CODEOWNERS doesn't mean you aren't wanted as a maintainer.
+It's simply to help us track active maintainers and adjust approval rules
+accordingly.
+
+If you have any questions or concerns, please comment below.
+
+**Removal Date:** TODO_ADD_DATE_1_MONTH_AFTER_TODAY
+```
+- [ ] Grant write access to new code owners once they answer the issue via `Settings -> Collaborators and teams -> Add people -> username -> Write role`

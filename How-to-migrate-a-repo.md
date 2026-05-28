@@ -97,4 +97,5 @@ If you have any questions or concerns, please comment below.
 
 **Removal Date:** TODO_ADD_DATE_1_MONTH_AFTER_TODAY
 ```
-- [ ] Grant write access to new code owners once they answer the issue via `Settings -> Collaborators and teams -> Add people -> username -> Write role`
+- [ ] Grant write access to active code owners once they answer the issue via `Settings -> Collaborators and teams -> Add people -> @username -> Write role`
+- [ ] Update CODEOWNERS file removing inactive code owners

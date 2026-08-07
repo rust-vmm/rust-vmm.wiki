@@ -35,6 +35,7 @@ While reorganize the repo layout, make sure you have checked the following:
 - [ ] In `<original-repo>/Cargo.toml`, change the `repository` field to `repository.workspace = true`
 - [ ] In `<original-repo>/Cargo.toml`, change all rust-vmm dependencies to use the local path in addition to the crates.io version. This is needed so that we test all changes together.
 - [ ] Move and modify (when necessary) auto-publishing github action (like `.github/workflows/release-*.yml`). If not publish action exist, create one based on the existing ones in the repository.
+- [ ] Merge `<original-repo>/.cargo/config.toml` into `.cargo/config.toml` since the cargo book [states](https://doc.rust-lang.org/cargo/reference/config.html#hierarchical-structure) that if cargo is invoked from a workspace then config.toml within packages are not read.
 - [ ] Merge `<original-repo>/CODEOWNERS` into `CODEOWNDERS`, list them after `<original-repo>` entry
 - [ ] Merge `<original-repo>/.gitignore` into `.gitignore`
 - [ ] If there is a custom pipeline, update it such that tests only get called when the code in the targeted crate is changed. See the [vm-memory custom pipeline](https://github.com/rust-vmm/rust-vmm/blob/main/vm-memory/.buildkite/custom-tests.json) for an example of how to achieve this.

@@ -50,6 +50,10 @@ Create a PR on https://github.com/rust-vmm/rust-vmm/compare adding in the descri
   - [ ] Merge `<original-repo>/.gitignore` into `.gitignore`
   - [ ] If there is a custom pipeline, update it such that tests only get called when the code in the targeted crate is changed. See the [vm-memory custom pipeline](https://github.com/rust-vmm/rust-vmm/blob/main/vm-memory/.buildkite/custom-tests.json) for an example of how to achieve this.
   - [ ] IMPORTANT: Custom pipeline are NOT automatically called by the CI. One of the Buildkite pipeline maintainers have to manually call it. This step is required before merging the PR. Ask one of the [maintainers](https://github.com/rust-vmm/community/blob/main/INFRASTRUCTURE.md#buildkite-ci) to update the pipeline for you.
+- [ ] Merge the PR (gatekeepers)
+  - [ ] Enable merge commit `Settings -> General -> Pull Requests -> Allow merge commits`
+  - [ ] Merge it with `Create a merge commit` button to preserve the history
+  - [ ] Disable merge commit `Settings -> General -> Pull Requests -> Allow merge commits`
 - [ ] Post Merge Actions (gatekeepers)
   - [ ] Move all issues still open from <original-repo> to the [rust-vmm](https://github.com/rust-vmm/rust-vmm) repo
     - [ ] Open each single issue

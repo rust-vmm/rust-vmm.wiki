@@ -68,7 +68,7 @@ Create a PR on https://github.com/rust-vmm/rust-vmm/compare adding in the descri
   - [ ] Archive the repository [NOTE: only maintainers have permissions to do these actions)
      - [ ] Update the About section of the repository to specify that it's now an archive and the code was moved: "This is a public archive. The code now lives in the mono-repo: https://github.com/rust-vmm/rust-vmm/"
      - [ ] Archive the repository
-- Update CODEOWNERS (gatekeepers)
+- [ ] Update CODEOWNERS (gatekeepers)
   - [ ] Open an issue in the [rust-vmm](https://github.com/rust-vmm/rust-vmm) using the template in https://github.com/rust-vmm/rust-vmm/wiki/How-to-migrate-a-repo#codeowners
   - [ ] Grant write access to active code owners once they answer the issue via `Settings -> Collaborators and teams -> Add people -> @username -> Write role`
   - [ ] Update CODEOWNERS file removing inactive code owners after _Removal date_

@@ -83,9 +83,7 @@ Move all issues, PRs, security advisors, and archive it as described in https://
 
 # CODEOWNERS
 
-Repo migration is an excellent opportunity to implement the [code owners policy](https://github.com/rust-vmm/community/blob/main/MAINTAINERS.md#inactive-codeowners-policy) that we defined but never implemented. So before granting write access to all new code owners, we can do the following steps:
-
-- [ ] Open an issue in the [rust-vmm](https://github.com/rust-vmm/rust-vmm) repo using the following template (replace `TODO_*`) like we did in https://github.com/rust-vmm/rust-vmm/issues/22
+Repo migration is an excellent opportunity to implement the [code owners policy](https://github.com/rust-vmm/community/blob/main/MAINTAINERS.md#inactive-codeowners-policy) that we defined but never implemented. So before granting write access to all new code owners we can open an issue in the [rust-vmm](https://github.com/rust-vmm/rust-vmm) repo using the following template (replace `TODO_*`) like we did in https://github.com/rust-vmm/rust-vmm/issues/22
 ```
 After moving `TODO_ADD_CRATE_NAMES` crate to the mono-repo, we’re trying to get a better understanding of the CODEOWNERS situation. We’ve established a policy, but we’ve never enforced it, so before granting access to this new repository, we’d like to explicitly ask all code owners if they’re still interested in maintaining this crate.
 
@@ -110,5 +108,3 @@ If you have any questions or concerns, please comment below.
 
 **Removal Date:** TODO_ADD_DATE_1_MONTH_AFTER_TODAY
 ```
-- [ ] Grant write access to active code owners once they answer the issue via `Settings -> Collaborators and teams -> Add people -> @username -> Write role`
-- [ ] Update CODEOWNERS file removing inactive code owners after _Removal date_

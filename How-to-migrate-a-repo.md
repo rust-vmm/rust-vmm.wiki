@@ -79,19 +79,7 @@ Note: merge commits are currently disabled, so before merging the migration PR, 
 
 # After merging
 
-- [ ] Move all issues still open from <original-repo> to the [rust-vmm](https://github.com/rust-vmm/rust-vmm) repo
-  - [ ] Open each single issue
-  - [ ] Click on **`-> Transfer issue`** button
-  - [ ] Select `rust-vmm` repo
-- [ ] Ask to move open PRs
-  - [ ] Close the PR (there is no way to move them)
-  - [ ] Leave a message for the author asking to re-open it in the new [rust-vmm](https://github.com/rust-vmm/rust-vmm) repo (e.g. _@ `<pr-author>` are you still interested in getting this PR merged? If yes, could you please re-open it in https://github.com/rust-vmm/rust-vmm/. We moved `<original-repo>` there._)
-- [ ] Move security advisors (it seems there is no way to move them, so we need to close and re-create)
-  - [ ] Add a reference to the original one
-  - [ ] Copy all the discussions to the new one
-- [ ] Archive the repository [NOTE: only maintainers have permissions to do these actions)
-   - [ ] Update the About section of the repository to specify that it's now an archive and the code was moved: "This is a public archive. The code now lives in the mono-repo: https://github.com/rust-vmm/rust-vmm/"
-   - [ ] Archive the repository
+Move all issues, PRs, security advisors, and archive it as described in https://github.com/rust-vmm/rust-vmm/wiki/How-to-migrate-a-repo#create-a-pr
 
 # CODEOWNERS
 

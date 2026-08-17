@@ -38,7 +38,7 @@ While reorganize the repo layout, make sure you have checked the TODO items desc
 git push merge-<original-repo>-into-rust-vmm <your-remote-fork>
 ```
 
-Create a PR on https://github.com/rust-vmm/rust-vmm/compare and in the description add the following TODO list keeping it updated:
+Create a PR on https://github.com/rust-vmm/rust-vmm/compare adding in the description the following TODO list keeping it updated:
 ```
 - [ ] Open PR with the merge of the `<original-repo>` into rust-vmm
   - [ ] Add `<original-repo>` (or members of `<original-repo>` if it is already a workspace) as a member of rust-vmm monorepo workspace in `Cargo.toml` (No nested workspaces)

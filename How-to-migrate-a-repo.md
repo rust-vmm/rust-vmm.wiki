@@ -6,9 +6,9 @@ pushd <original-repo>
 # Create a folder named <original-repo> and put everything tracked into it
 # This is to avoid conflicts while merging into rust-vmm monorepo
 mkdir <original-repo>
-mv <everything-tracked-in-repo> <original-repo>
+git mv <everything-tracked-in-repo> <original-repo>
 # Commit this change locally
-git add ... & git commit -s ...
+git commit -s ...
 # Now the original repo to be merged is ready
 popd
 ```
